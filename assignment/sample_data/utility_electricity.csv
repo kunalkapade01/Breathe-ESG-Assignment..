@@ -1,0 +1,5 @@
+account_number,meter_number,service_address,billing_period_start,billing_period_end,usage_kwh,demand_kw,total_cost,rate_schedule,read_type
+ACT-001234,MTR-5678,"100 Industrial Pkwy, Newark NJ",2024-01-15,2024-02-13,45230,125.5,6784.50,SC-9,ACTUAL
+ACT-001234,MTR-5678,"100 Industrial Pkwy, Newark NJ",2024-02-14,2024-03-14,42100,118.2,6315.00,SC-9,ACTUAL
+ACT-001234,MTR-5679,"100 Industrial Pkwy, Newark NJ - Warehouse",2024-01-15,2024-02-13,12800,45.0,1920.00,SC-2,ESTIMATED
+ACT-001234,MTR-5678,"100 Industrial Pkwy, Newark NJ",2024-03-15,2024-04-14,600000,130.0,90000.00,SC-9,ACTUAL

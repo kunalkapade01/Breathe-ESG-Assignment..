@@ -1,0 +1,6 @@
+report_id,employee_name,expense_type,transaction_date,vendor_name,origin,destination,trip_distance,cabin_class,number_of_nights,amount,currency
+RPT-2024-001,Jane Smith,AIR,2024-03-15,Delta Airlines,JFK,LAX,,ECONOMY,,485.00,USD
+RPT-2024-001,Jane Smith,HOTEL,2024-03-15,Marriott,,,,3,675.00,USD
+RPT-2024-001,Jane Smith,TAXI,2024-03-15,Uber,,,22.5,,,35.00,USD
+RPT-2024-002,Bob Jones,AIR,2024-04-02,British Airways,JFK,LHR,,BUSINESS,,3200.00,USD
+RPT-2024-003,Alice Chen,CAR_RENTAL,2024-04-10,Hertz,,,180.0,,,245.00,USD
